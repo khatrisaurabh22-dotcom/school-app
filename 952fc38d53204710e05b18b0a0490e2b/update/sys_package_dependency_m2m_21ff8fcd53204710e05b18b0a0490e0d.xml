@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Task table schema" source="com.glide.task">b0ba8358d91322104f34b1a02102beb6</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-28 03:26:13</sys_created_on>
+        <sys_id>21ff8fcd53204710e05b18b0a0490e0d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="School" source="x_1576191_school">952fc38d53204710e05b18b0a0490e2b</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-28 03:26:13</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

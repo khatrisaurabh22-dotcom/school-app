@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d9ff4fcd53204710e05b18b0a0490ee6" extends="task" label="School Table" max_length="40" name="x_1576191_school_school_table" type="collection"/>
+</database>
